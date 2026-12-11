@@ -1,0 +1,39 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Builds (Windows player, installer, previews) - large, rebuilt from the project
+/[Bb]uilds/
+/[Bb]uild/
+*.apk
+*.aab
+
+# IDE / generated project files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Crash reports and temp
+sysinfo.txt
+crashlytics-build.properties
+*.tmp
+
+# Unity build cache
+.utmp/

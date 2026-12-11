@@ -1,0 +1,551 @@
+fileFormatVersion: 2
+guid: e78d0ab6f03c7c44aacc44c43485e446
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover02
+    second: {fileID: 2100000, guid: 78416e06ffa51f047a6e7993ccd62073, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover06
+    second: {fileID: 2100000, guid: 8c7c9e42821a42346a30fadb9809b848, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover07
+    second: {fileID: 2100000, guid: af7a333b284fe424b9e363ff2477cc84, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover08
+    second: {fileID: 2100000, guid: 2504caee4390bc040b31716eef40f6d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover13
+    second: {fileID: 2100000, guid: 63fea6e5c82bfe84fbe9d559c14c99b5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover15
+    second: {fileID: 2100000, guid: 6c59aadcfe19d654da499348caecdfc8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover23
+    second: {fileID: 2100000, guid: 65ac68e0d6692e04291ce625d08e1152, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover24
+    second: {fileID: 2100000, guid: aa9ab771a90a98145a6efdf354624924, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover29
+    second: {fileID: 2100000, guid: 628b98960ccb04c48be98fb7198bbc17, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover34
+    second: {fileID: 2100000, guid: 688d04cd172802e4b8fac993986bb737, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover35
+    second: {fileID: 2100000, guid: 0c695da0554c36c47a9044d98da0b288, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover36
+    second: {fileID: 2100000, guid: a213b2d687e49db48b7e5ffea8490040, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover37
+    second: {fileID: 2100000, guid: 2d515b30389ba964da5190dd5ff2f693, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover41
+    second: {fileID: 2100000, guid: 948ae0a221386a6489a86ea958207267, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover42
+    second: {fileID: 2100000, guid: 4a3aaec86ae9df04f8b2058b7c415250, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover47
+    second: {fileID: 2100000, guid: d7b6f53fae58ceb4e9a7af8eea71eef5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover48
+    second: {fileID: 2100000, guid: 5b39b41c1a872df4c82ab4b41074103d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover49
+    second: {fileID: 2100000, guid: 189fbbd2a7490d842852d24fd2e7335d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover51
+    second: {fileID: 2100000, guid: daa86cef43fc48e4c8653bc07919d9b1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover54
+    second: {fileID: 2100000, guid: 04a23ea1ca7db9148a9d22257710bb53, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover62
+    second: {fileID: 2100000, guid: 3ad8ab9adb5781841ad8d76e01d32d92, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover65
+    second: {fileID: 2100000, guid: a469452f2da604443a81a2a647b6fa38, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover66
+    second: {fileID: 2100000, guid: b4cb78fd2beb397419d0856f64cd610d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover68
+    second: {fileID: 2100000, guid: 6e2b10d08060cb5479495e504f42345c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover69
+    second: {fileID: 2100000, guid: 3599cdbf3b0a3414ca291c643ec642a5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover75
+    second: {fileID: 2100000, guid: 0fac07e6c20d0dd498005884fe384291, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover79
+    second: {fileID: 2100000, guid: efa1488837138d642a98029932ce49cc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover80
+    second: {fileID: 2100000, guid: 49b92b4884659f2478bd7804a0ec8acf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover83
+    second: {fileID: 2100000, guid: 951ba2d9b2aac8548886ca42ff8d2620, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover85
+    second: {fileID: 2100000, guid: d35e3a6292d0bcb4492ab6f1b8f1805c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_hardcover_01_cover87
+    second: {fileID: 2100000, guid: b37b99507ce51564b832f37027fdeb99, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover01
+    second: {fileID: 2100000, guid: c2dddb0838ed02f4f8b0a2a3d0680752, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover04
+    second: {fileID: 2100000, guid: cae5eb4fb86a4a94c856f6047016d80d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover05
+    second: {fileID: 2100000, guid: bec73ce0702d68c428fd273102af0d0a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover09
+    second: {fileID: 2100000, guid: 3c1e35b46aea05542a8c887182aa9e6e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover11
+    second: {fileID: 2100000, guid: ea2c68e2ac01738498b10ad68483693e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover12
+    second: {fileID: 2100000, guid: 20d030562b78b0644a892aeb396a5d31, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover14
+    second: {fileID: 2100000, guid: 0f6db8c3509025b4a9b5052acc9315cd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover25
+    second: {fileID: 2100000, guid: 3ea10d7c5946cd84abded58bf9ddffee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover27
+    second: {fileID: 2100000, guid: e9681939cdb408b47ace56e59e8c81f6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover28
+    second: {fileID: 2100000, guid: 043e57a811bdc0a4b84936dc1022cad7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover31
+    second: {fileID: 2100000, guid: 5c73045c359312649b5b096b53b02c5c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover32
+    second: {fileID: 2100000, guid: 4cb1534859ff721439ccc9ebc6dbc2a7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover33
+    second: {fileID: 2100000, guid: 08aa7989a5f50e94b8261a8bab72c5ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover38
+    second: {fileID: 2100000, guid: f457b590424994b47bd939f36d0d9784, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover39
+    second: {fileID: 2100000, guid: 04cc8f1fea0c1c64da6c886aa85da815, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover40
+    second: {fileID: 2100000, guid: 0d33ae54bc7a5044e86c519c737c4008, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover45
+    second: {fileID: 2100000, guid: f125c9711241a0b4785d32a690731965, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover46
+    second: {fileID: 2100000, guid: 9cd68a62431282d40af8c849ba24d3ae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover52
+    second: {fileID: 2100000, guid: 0c21ffb6d6e50364eb70722fa56a3be7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover56
+    second: {fileID: 2100000, guid: 2530afe85f2f4104dafeee58de0d5425, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover58
+    second: {fileID: 2100000, guid: b7fe978d73bd6c64ba8f096cbcc3e558, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover59
+    second: {fileID: 2100000, guid: b376f856be2d3c440899caf3210b3954, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover61
+    second: {fileID: 2100000, guid: 3df54327deae8e24e9c5df768b591577, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover63
+    second: {fileID: 2100000, guid: 29dfc18b1b6f87a45a2a56eb4739f931, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover64
+    second: {fileID: 2100000, guid: 81c9ca70d4fd5144c93cec9051957e81, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover67
+    second: {fileID: 2100000, guid: 13d8971e8bb00344aacd46c98aaa5b14, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover70
+    second: {fileID: 2100000, guid: 5593aee27ce3af64fa30e5027a770b5e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover76
+    second: {fileID: 2100000, guid: 94fa416fb3facac449d4afbf34bb2cc7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover77
+    second: {fileID: 2100000, guid: 524f65b0d8534034ea43b48c3291dc6c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover78
+    second: {fileID: 2100000, guid: 683e16a9592040b4dbe642e29e97311c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover81
+    second: {fileID: 2100000, guid: 39c7113fc6553774281c5c29bc7f6060, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover82
+    second: {fileID: 2100000, guid: a76c74d7e5cf4274a8e3ef42658d88f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover86
+    second: {fileID: 2100000, guid: 16317e4166d8c684badfb0046e6b1537, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: book_softcover_01_cover88
+    second: {fileID: 2100000, guid: bf87b699b5643cc4f86149c376986637, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: catalogue_hardcover_01_cover03
+    second: {fileID: 2100000, guid: b985cc9fd7497564d8a1f133c4d80b18, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: catalogue_hardcover_01_cover44
+    second: {fileID: 2100000, guid: 244092dbf1a663645baf528d0498d7ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: catalogue_hardcover_01_cover55
+    second: {fileID: 2100000, guid: e62199a5ef4aa45409971ea1182525cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: catalogue_hardcover_01_cover60
+    second: {fileID: 2100000, guid: 1a6e93ce375d9a04eaf92a1c1c04650a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: catalogue_softcover_01_cover10
+    second: {fileID: 2100000, guid: 8e200d303e534fa40915416aae166051, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: catalogue_softcover_01_cover26
+    second: {fileID: 2100000, guid: 88e83fc1f97c3f74d917062f6f2c38c4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: catalogue_softcover_01_cover57
+    second: {fileID: 2100000, guid: 2a87f40857b45944094f6d1130da1a62, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: magazine_01_cover16
+    second: {fileID: 2100000, guid: 6c7fdf1a374b62743b0e8c15b34f288f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: magazine_01_cover17
+    second: {fileID: 2100000, guid: ba8dace0cdbeba846923d10d9c737d21, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: magazine_01_cover18
+    second: {fileID: 2100000, guid: 8b06333d4eaa6f34c9d729b0fa5169c2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: magazine_01_cover19
+    second: {fileID: 2100000, guid: 898c8d99355c13448929ea66985f7777, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: magazine_01_cover20
+    second: {fileID: 2100000, guid: 7d4f82dc2d357e4488907f24f2a8bf5a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: magazine_01_cover21
+    second: {fileID: 2100000, guid: 4e07a4d0910d2f941ba9c92e480da4c8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: magazine_01_cover22
+    second: {fileID: 2100000, guid: 55df4ff64ff3178469bc9f5b2b672cc7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: magazine_01_cover43
+    second: {fileID: 2100000, guid: bdb4d957700f18141a9212d870866bd0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: magazine_01_cover50
+    second: {fileID: 2100000, guid: aa234310e1365ae48ae686d7d4bf9e3f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: magazine_01_cover53
+    second: {fileID: 2100000, guid: e57eb1a7a3830174bba0c7d634189246, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: magazine_01_cover71
+    second: {fileID: 2100000, guid: 84ba3405d77135b44a0109e36c94eac5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: magazine_01_cover72
+    second: {fileID: 2100000, guid: f96a2c51635cdb042879016df3a0296c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: magazine_01_cover73
+    second: {fileID: 2100000, guid: 09165a5feba54694492fd2ed513c3a5e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: magazine_01_cover74
+    second: {fileID: 2100000, guid: e06ee5af9dcf5164c8408e5ce892fe04, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: magazine_01_cover89
+    second: {fileID: 2100000, guid: d2859575713f8654da5cc7021a5af783, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 1
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
